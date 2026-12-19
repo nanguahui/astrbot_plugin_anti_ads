@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+*.tmp
+*.bak
+.DS_Store
+.env
+state.json
+events.jsonl
+evidence/
+evidence_found/
+data/
+config/
+test_*.py

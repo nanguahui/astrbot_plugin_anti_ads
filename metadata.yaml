@@ -1,0 +1,5 @@
+name: astrbot_plugin_anti_ads
+desc: QQ 官方群引流消息自动撤回、递增处罚与入群审查
+version: 1.5.0
+author: nangua
+repo: https://github.com/nanguahui/astrbot_plugin_anti_ads
